@@ -192,7 +192,7 @@ footer a{color:var(--sky);font-weight:600}
       <a class="hide-sm" href="#instalar">Instalar</a>
       <a class="hide-sm" href="#precio">Precio</a>
       <a class="hide-sm" href="#faq">Preguntas</a>
-      <a class="btn btn-primary" style="padding:.55rem 1rem" data-app href="#">Abrir la app</a>
+      <a class="btn btn-primary" style="padding:.55rem 1rem" href="https://llavero-gc.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir la app</a>
     </nav>
   </div>
 </header>
@@ -205,7 +205,7 @@ footer a{color:var(--sky);font-weight:600}
         <h1>Tus alquileres, en orden.</h1>
         <p class="lead">Para propietarios con 1 a 5 unidades alquiladas o pequeñas inmobiliarias. Sabé cuánto cobrar este mes, cuándo toca ajustar el alquiler y cuándo vence cada contrato.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" data-app href="#">Probar gratis</a>
+          <a class="btn btn-primary" href="https://llavero-gc.vercel.app/" target="_blank" rel="noopener noreferrer">Probar gratis</a>
           <a class="btn btn-ghost" href="#la-app">Ver la app</a>
         </div>
         <div class="badges">
@@ -347,7 +347,7 @@ footer a{color:var(--sky);font-weight:600}
       </div>
       <p class="inst-note"><b>Instalala antes de cargar tus datos.</b> Los datos quedan guardados en el dispositivo y, en algunos celulares, la app instalada no comparte lo que cargaste desde el navegador. Hacé un backup periódico para no perder nada.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" data-app href="#">Abrir la app para instalarla</a>
+        <a class="btn btn-primary" href="https://llavero-gc.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir la app para instalarla</a>
       </div>
       <p class="note" style="margin-top:1rem;color:var(--muted);font-size:.88rem">Los nombres de los botones pueden variar según la versión de tu navegador o sistema.</p>
     </div>
@@ -385,7 +385,7 @@ footer a{color:var(--sky);font-weight:600}
             <li>Pantalla “Este mes”</li>
             <li>Alertas de ajustes y vencimientos</li>
           </ul>
-          <a class="btn btn-ghost" data-app href="#">Probar gratis</a>
+          <a class="btn btn-ghost" href="https://llavero-gc.vercel.app/" target="_blank" rel="noopener noreferrer">Probar gratis</a>
         </div>
         <div class="plan pro">
           <h3>Premium</h3>
@@ -397,7 +397,7 @@ footer a{color:var(--sky);font-weight:600}
             <li>Recordatorios en tu calendario (.ics)</li>
             <li>Punitorios y plantillas múltiples</li>
           </ul>
-          <a class="btn btn-primary" data-wa href="#">Comprar por WhatsApp</a>
+          <a class="btn btn-primary" href="https://wa.me/5493584268768?text=Hola!%20Quiero%20comprar%20Llavero%20Premium" target="_blank" rel="noopener noreferrer">Comprar por WhatsApp</a>
           <p class="note" style="margin-top:.9rem;text-align:center">Coordinamos el pago por chat y te enviamos tu código de activación.</p>
         </div>
       </div>
@@ -422,7 +422,7 @@ footer a{color:var(--sky);font-weight:600}
     <div class="wrap">
       <h2>Empezá con tu primer contrato.</h2>
       <p>Gratis, sin registro y en un minuto.</p>
-      <a class="btn btn-primary" data-app href="#">Abrir Llavero</a>
+      <a class="btn btn-primary" href="https://llavero-gc.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir Llavero</a>
     </div>
   </div>
 
@@ -431,22 +431,15 @@ footer a{color:var(--sky);font-weight:600}
 <footer>
   <div class="wrap">
     <p>Llavero es una herramienta de organización independiente. Los cálculos son una ayuda y dependen de los índices que cargues y de lo pactado en tu contrato. No constituye asesoramiento legal ni contable.</p>
-    <p>¿Dudas o soporte? <a data-wa-help href="#">Escribinos por WhatsApp</a>.</p>
+    <p>¿Dudas o soporte? <a href="https://wa.me/5493584268768?text=Hola!%20Tengo%20una%20consulta%20sobre%20Llavero" target="_blank" rel="noopener noreferrer">Escribinos por WhatsApp</a>.</p>
     <p>© <span id="y"></span> Llavero</p>
   </div>
 </footer>
 
 <script>
 /* Configurá estos valores antes de publicar */
-var APP_URL = "https://llavero-gc.vercel.app/";   // URL de la app
-var PRICE   = 120000;                              // Precio Premium (ARS). Se actualiza acá y en ningún otro lado
-var WA_NUM  = "5493584268768";
-var WA_URL  = "https://wa.me/" + WA_NUM + "?text=" + encodeURIComponent("Hola, quiero comprar Llavero Premium");
-var WA_HELP = "https://wa.me/" + WA_NUM + "?text=" + encodeURIComponent("Hola, tengo una consulta sobre Llavero");
+var PRICE = 120000; // Precio Premium (ARS). Se actualiza acá y en ningún otro lado
 
-document.querySelectorAll("[data-app]").forEach(function(a){a.href=APP_URL});
-document.querySelectorAll("[data-wa]").forEach(function(a){a.href=WA_URL;a.target="_blank";a.rel="noopener"});
-document.querySelectorAll("[data-wa-help]").forEach(function(a){a.href=WA_HELP;a.target="_blank";a.rel="noopener"});
 document.getElementById("y").textContent=new Date().getFullYear();
 
 var $=function(id){return document.getElementById(id)};
